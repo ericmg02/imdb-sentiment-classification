@@ -1,0 +1,7 @@
+datasets==4.8.4
+matplotlib==3.10.6
+nltk==3.9.2
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+jupyterlab>=4,<5
